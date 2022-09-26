@@ -27,7 +27,7 @@ Ons huidig design is gemaakt door [Daan](https://github.com/DaanKorver) die ons 
 
 ## Eerste idee 
 
-Na lang brainstormen waren wij op het idee gekomen om een soort van metro systeem te maken voor de members binnen de founders tribe/squad. Dit omdat iedereen naar school komt met het openbaar vervoer en dit meestal een structuur heeft die later uitgebreid kan worden. Omdat wij nu een kleine opleiding zijn past dit ontwerp bij het idee van een algemene social website waar (oud) studenten hun voortgang bij gehouden kan worden.  
+Na lang brainstormen ben ik op het idee gekomen om een soort van metro systeem te maken voor de members binnen de founders tribe/squad. Dit omdat iedereen naar school komt met het openbaar vervoer en dit meestal een structuur heeft die later uitgebreid kan worden. Omdat wij nu een kleine opleiding zijn past dit ontwerp bij het idee van een algemene social website waar (oud) studenten hun voortgang bij gehouden kan worden.  
 
 ![](https://github.com/Finnvb/your-tribe-for-life-squad-page/blob/main/docs/sketches.jpg)
 
